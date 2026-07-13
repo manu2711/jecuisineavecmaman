@@ -1,3 +1,6 @@
-body {
-    background-color: skyblue;
-}
+/* BASE */
+@import url('base/base.css');
+
+/* PAGES */
+@import url('base/typography.css');
+@import url('pages/admin.css');

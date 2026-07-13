@@ -1,0 +1,102 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Admin | Configuration
+{% endblock %}
+
+{% block body %}
+	<div class="admin-shell">
+
+		{% include "./admin/_admin_sidebar.html.twig" %}
+
+		<!-- MAIN -->
+		<div class="admin-main">
+
+			<header class="topbar">
+				<div class="topbar-search">
+					<svg viewbox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+					<input type="text" placeholder="Rechercher un dossier, un client, un n° de suivi…">
+				</div>
+				<div class="topbar-actions">
+					<button class="icon-btn" aria-label="Notifications">
+						<svg viewbox="0 0 24 24"><path d="M12 3a5 5 0 0 0-5 5v3.5c0 .8-.3 1.6-.8 2.3L5 16h14l-1.2-2.2c-.5-.7-.8-1.5-.8-2.3V8a5 5 0 0 0-5-5Z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+						<span class="notif-dot"></span>
+					</button>
+					<a href="{{ path('admin_configuration_new' )}}" class="btn btn-primary">New Config</a>
+				</div>
+			</header>
+
+			<main class="content">
+				<div class="content-head">
+					<div>
+						<h1>Configuration</h1>
+					</div>
+				</div>
+
+				<div
+					class="content-grid">
+
+					<!-- CONFIGURATIONS TABLE -->
+					<section class="panel panel-table">
+						<div class="panel-head">
+							<h2>Configurations</h2>
+							<a href="#" class="link-more">Voir tout →</a>
+						</div>
+
+						<table class="data-table">
+							<thead>
+								<tr>
+									<th>Name</th>
+									<th>Content</th>
+								</tr>
+							</thead>
+							<tbody>
+								{% for configuration in configurations %}
+									<tr>
+										<td class="mono">{{ configuration.name }}</td>
+										<td>{{ configuration.content }}</td>
+									</tr>
+								{% endfor %}
+							</tbody>
+						</table>
+					</section>
+
+					<!-- RIGHT COLUMN -->
+					<div class="side-col">
+
+						<section class="panel">
+							<div class="panel-head">
+								<h2>Devis en attente</h2>
+							</div>
+							<ul class="quote-list">
+								<li>
+									<div>
+										<span class="quote-client">Voss Maritime GmbH</span>
+										<span class="quote-route mono">HAM → CDG · Routier</span>
+									</div>
+									<span class="badge badge-warn">Envoyé il y a 2j</span>
+								</li>
+								<li>
+									<div>
+										<span class="quote-client">Delta Composants</span>
+										<span class="quote-route mono">CDG → SIN · Aérien</span>
+									</div>
+									<span class="badge badge-warn">Envoyé il y a 4j</span>
+								</li>
+								<li>
+									<div>
+										<span class="quote-client">Atlantique Fret</span>
+										<span class="quote-route mono">MRS → LOS · Maritime</span>
+									</div>
+									<span class="badge badge-danger">À relancer</span>
+								</li>
+							</ul>
+						</section>
+
+						
+
+					</div>
+				</div>
+			</main>
+		</div>
+	</div>
+{% endblock %}

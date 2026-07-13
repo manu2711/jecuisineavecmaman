@@ -1,0 +1,231 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ForwardHub
+{% endblock %}
+
+{% block body %}
+	<header class="site-header">
+		<div class="wrap header-inner">
+			<a href="#" class="logo">
+				<span class="logo-mark">FH</span>
+				<span class="logo-word">Forward<em>Hub</em>
+				</span>
+			</a>
+			<nav class="main-nav">
+				<a href="#services">Services</a>
+				<a href="#process">Comment ça marche</a>
+				<a href="#reseau">Réseau</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<div class="header-actions">
+				<a href="#tracking" class="btn btn-ghost">Suivre un envoi</a>
+				<a href="#contact" class="btn btn-primary">Demander un devis</a>
+			</div>
+			<button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+	</header>
+
+	<main>
+
+		<!-- HERO -->
+		<section class="hero">
+			<div class="wrap hero-inner">
+				<div class="hero-copy">
+					<p class="eyebrow">TRANSITAIRE &amp; COMMISSIONNAIRE EN TRANSPORT</p>
+					<h1>Votre marchandise,<br>
+						suivie à la lettre<br><span class="accent">jusqu'à destination.</span>
+					</h1>
+					<p class="hero-lede">
+						ForwarderHub organise vos flux maritimes, aériens et routiers de bout en bout —
+						          réservation, douane, entreposage — avec un seul interlocuteur et une visibilité totale
+						          sur chaque étape du transit.
+					</p>
+					<div class="hero-actions">
+						<a href="#contact" class="btn btn-primary btn-lg">Demander un devis</a>
+						<a href="#services" class="btn btn-outline btn-lg">Découvrir nos services</a>
+					</div>
+				</div>
+
+				<div class="hero-visual" aria-hidden="true">
+					<div class="manifest-card">
+						<div class="manifest-head">
+							<span class="manifest-label">LETTRE DE TRANSPORT</span>
+							<span class="manifest-num">N° FH-208471-CDGSIN</span>
+						</div>
+
+						<div class="route">
+							<div class="port">
+								<span class="port-code">CDG</span>
+								<span class="port-city">Paris, FR</span>
+							</div>
+
+							<div class="route-line">
+								<svg class="plane" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M2 16.5 L22 8 L18 16 L22 16.5 L2 21 L4.5 16.8 Z" fill="currentColor"/>
+								</svg>
+							</div>
+
+							<div class="port port-end">
+								<span class="port-code">SIN</span>
+								<span class="port-city">Singapour, SG</span>
+							</div>
+						</div>
+
+						<div class="manifest-rows">
+							<div class="m-row">
+								<span>Mode</span>
+								<span>Aérien — Express</span>
+							</div>
+							<div class="m-row">
+								<span>Poids</span>
+								<span>1 240 kg</span>
+							</div>
+							<div class="m-row">
+								<span>Statut</span>
+								<span class="status-ok">En transit — J+2</span>
+							</div>
+						</div>
+
+						<div class="stamp">
+							<svg viewbox="0 0 140 140" class="stamp-svg">
+								<defs>
+									<path id="stampCircle" d="M 70,70 m -54,0 a 54,54 0 1,1 108,0 a 54,54 0 1,1 -108,0"/>
+								</defs>
+								<circle cx="70" cy="70" r="54" class="stamp-ring"/>
+								<circle cx="70" cy="70" r="42" class="stamp-ring-inner"/>
+								<text class="stamp-text">
+									<textPath href="#stampCircle" startoffset="0%">
+										FORWARDERHUB · GLOBAL FREIGHT NETWORK ·
+									</textPath>
+								</text>
+								<text x="70" y="76" text-anchor="middle" class="stamp-center">EST.</text>
+							</svg>
+						</div>
+
+						<div class="perforation" aria-hidden="true"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- MANIFEST STATS STRIP -->
+		<section class="stats-strip">
+			<div class="wrap stats-grid">
+				<div class="stat">
+					<span class="stat-field">PAYS DESSERVIS</span>
+					<span class="stat-value">118+</span>
+				</div>
+				<div class="stat">
+					<span class="stat-field">ENVOIS TRAITÉS / AN</span>
+					<span class="stat-value">42 600</span>
+				</div>
+				<div class="stat">
+					<span class="stat-field">TAUX DE PONCTUALITÉ</span>
+					<span class="stat-value">98,7%</span>
+				</div>
+				<div class="stat">
+					<span class="stat-field">AGENTS PARTENAIRES</span>
+					<span class="stat-value">340</span>
+				</div>
+			</div>
+		</section>
+
+		<!-- SERVICES -->
+		<section class="services" id="services">
+			<div class="wrap">
+				<p class="eyebrow center">NOS SERVICES</p>
+				<h2 class="section-title center">Un mode de transport pour chaque contrainte</h2>
+
+				<div class="services-grid">
+					<article class="service-card">
+						<svg class="service-icon" viewbox="0 0 48 48" fill="none"><path d="M6 30h36l-4 10H10L6 30Z" stroke="currentColor" stroke-width="1.6"/><path d="M12 30V14a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v16" stroke="currentColor" stroke-width="1.6"/><path d="M4 30h40" stroke="currentColor" stroke-width="1.6"/></svg>
+						<h3>Fret maritime</h3>
+						<p>Conteneurs complets (FCL) ou groupage (LCL) sur les principales routes Europe / Asie / Amériques, au meilleur rapport coût-délai.</p>
+					</article>
+
+					<article class="service-card">
+						<svg class="service-icon" viewbox="0 0 48 48" fill="none"><path d="M4 26 40 12l4 4-16 12 4 14-6 2-8-14-10 6-2-6 6-4-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+						<h3>Fret aérien</h3>
+						<p>Solutions express ou standard pour vos marchandises sensibles au délai, avec suivi en temps réel jusqu'à l'aéroport de destination.</p>
+					</article>
+
+					<article class="service-card">
+						<svg class="service-icon" viewbox="0 0 48 48" fill="none"><rect x="6" y="18" width="20" height="14" rx="1" stroke="currentColor" stroke-width="1.6"/><path d="M26 22h8l6 6v4h-14v-10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="14" cy="34" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="32" cy="34" r="3" stroke="currentColor" stroke-width="1.6"/></svg>
+						<h3>Routier &amp; ferroviaire</h3>
+						<p>Pré- et post-acheminement, transport dédié ou groupage terrestre en Europe, avec des partenaires transporteurs qualifiés.</p>
+					</article>
+
+					<article class="service-card">
+						<svg class="service-icon" viewbox="0 0 48 48" fill="none"><path d="M24 5 42 14v6c0 12-7.6 21-18 25C13.6 41 6 32 6 20v-6L24 5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 24l5 5 10-11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						<h3>Douane &amp; entreposage</h3>
+						<p>Dédouanement import/export, gestion documentaire et stockage temporaire dans nos entrepôts sous douane partenaires.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- PROCESS AS ROUTE -->
+		<section class="process" id="process">
+			<div class="wrap">
+				<p class="eyebrow center">LE PARCOURS DE VOTRE ENVOI</p>
+				<h2 class="section-title center">Cinq étapes, un seul interlocuteur</h2>
+
+				<ol class="route-timeline">
+					<li>
+						<span class="rt-num">01</span>
+						<span class="rt-title">Demande de devis</span>
+						<span class="rt-desc">Vous décrivez votre marchandise, l'origine et la destination.</span>
+					</li>
+					<li>
+						<span class="rt-num">02</span>
+						<span class="rt-title">Réservation</span>
+						<span class="rt-desc">Nous bloquons la capacité auprès des compagnies maritimes ou aériennes.</span>
+					</li>
+					<li>
+						<span class="rt-num">03</span>
+						<span class="rt-title">Enlèvement</span>
+						<span class="rt-desc">Prise en charge chez le chargeur et acheminement vers le point de départ.</span>
+					</li>
+					<li>
+						<span class="rt-num">04</span>
+						<span class="rt-title">Transit &amp; douane</span>
+						<span class="rt-desc">Transport international et formalités douanières gérées pour vous.</span>
+					</li>
+					<li>
+						<span class="rt-num">05</span>
+						<span class="rt-title">Livraison</span>
+						<span class="rt-desc">Remise de la marchandise à l'adresse finale, preuve de livraison à l'appui.</span>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<!-- TESTIMONIAL -->
+		<section class="testimonial">
+			<div class="wrap testimonial-inner">
+				<blockquote>
+					« ForwarderHub a repris la gestion de nos imports depuis l'Asie du Sud-Est en moins de trois semaines.
+					        Un seul point de contact, une visibilité constante sur nos conteneurs — c'est ce qu'on cherchait depuis longtemps. »
+				</blockquote>
+				<p class="testimonial-author">— Responsable logistique, groupe industriel (France)</p>
+			</div>
+		</section>
+
+		<!-- CTA BANNER -->
+		<section class="cta-banner" id="contact">
+			<div class="wrap cta-inner">
+				<h2>Prêt à simplifier vos expéditions internationales ?</h2>
+				<p>Recevez une offre chiffrée sous 24h ouvrées, adaptée à votre volume et vos délais.</p>
+				<a href="#" class="btn btn-paper btn-lg">Demander un devis gratuit</a>
+			</div>
+		</section>
+
+	</main>
+
+{% include "shared/_footer.html.twig" %}
+
+{% endblock %}
