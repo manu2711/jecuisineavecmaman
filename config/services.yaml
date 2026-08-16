@@ -25,3 +25,5 @@ services:
     # ENTITY LISTENERS
     App\EntityListener\ConfigurationListener:
         tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to Configuration Entity
+    App\EntityListener\ArticleListener:
+        tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to NewsArticle Entity

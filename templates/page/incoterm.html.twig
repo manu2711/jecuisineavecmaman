@@ -1,0 +1,139 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ForwardHub
+{% endblock %}
+
+{% block body %}
+	<main>
+		<!-- HERO -->
+		<section class="hero">
+			<div class="wrap">
+				<div class="hero-copy">
+					<h1>Incoterms® 2020</h1>
+					<p class="hero-lede">
+						Incoterms (International Commercial Terms) are a set of 11 rules published by the International Chamber of Commerce (ICC). They answer three questions for every shipment: who arranges and pays for transport, at what point the risk of loss or damage passes from seller to buyer, and who handles export and import customs clearance. The edition currently in force is Incoterms® 2020, effective since 1 January 2020 — no new edition has been published since, as the ICC typically revises the rules about once a decade.
+					</p>
+					{% for incoterm in incoterms %}
+						<h2> {{ incoterm.acronym }} {{ incoterm.name }}</h2>
+						<p>{{ incoterm.description }}</p>
+					{% endfor %}
+				</div>
+
+				<div>
+					<svg viewbox="0 0 1040 796" xmlns="http://www.w3.org/2000/svg">
+						<rect x="0" y="0" width="1040" height="796" fill="#F5F3EE"/>
+						<text x="30" y="42" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#800020">INCOTERMS&#174; 2020</text>
+						<text x="30" y="76" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="500" fill="#0B0146">Transfer of risk &amp; cost, at a glance</text>
+						<line x1="30" y1="94" x2="1000" y2="94" stroke="#D9D4C8" stroke-width="1"/>
+						<text x="30" y="126" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#6B6880">APPLICABLE TO ANY MODE OF TRANSPORT</text>
+						<text x="30" y="164.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">EXW</text>
+						<text x="90" y="164.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Ex Works</text>
+						<line x1="350.0" y1="159.0" x2="1000.0" y2="159.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="159.0" x2="363.0" y2="159.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="363.0" y1="159.0" x2="1000.0" y2="159.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="363.0" cy="159.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="206.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">FCA</text>
+						<text x="90" y="206.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Free Carrier</text>
+						<line x1="350.0" y1="201.0" x2="1000.0" y2="201.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="201.0" x2="480.0" y2="201.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="480.0" y1="201.0" x2="1000.0" y2="201.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="480.0" cy="201.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="248.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">CPT</text>
+						<text x="90" y="248.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Carriage Paid To</text>
+						<line x1="350.0" y1="243.0" x2="1000.0" y2="243.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="243.0" x2="480.0" y2="243.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="480.0" y1="243.0" x2="1000.0" y2="243.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<line x1="480.0" y1="236.0" x2="902.5" y2="236.0" stroke="#B08D57" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/>
+						<circle cx="902.5" cy="236.0" r="3" fill="#B08D57"/>
+						<circle cx="480.0" cy="243.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="290.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">CIP</text>
+						<text x="90" y="290.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Carriage and Insurance Paid To</text>
+						<line x1="350.0" y1="285.0" x2="1000.0" y2="285.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="285.0" x2="480.0" y2="285.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="480.0" y1="285.0" x2="1000.0" y2="285.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<line x1="480.0" y1="278.0" x2="902.5" y2="278.0" stroke="#B08D57" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/>
+						<circle cx="902.5" cy="278.0" r="3" fill="#B08D57"/>
+						<circle cx="480.0" cy="285.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="332.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">DAP</text>
+						<text x="90" y="332.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Delivered at Place</text>
+						<line x1="350.0" y1="327.0" x2="1000.0" y2="327.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="327.0" x2="902.5" y2="327.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="902.5" y1="327.0" x2="1000.0" y2="327.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="902.5" cy="327.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="374.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">DPU</text>
+						<text x="90" y="374.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Delivered at Place Unloaded</text>
+						<line x1="350.0" y1="369.0" x2="1000.0" y2="369.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="369.0" x2="948.0" y2="369.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="948.0" y1="369.0" x2="1000.0" y2="369.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="948.0" cy="369.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="416.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">DDP</text>
+						<text x="90" y="416.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Delivered Duty Paid</text>
+						<line x1="350.0" y1="411.0" x2="1000.0" y2="411.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="411.0" x2="935.0" y2="411.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="935.0" y1="411.0" x2="1000.0" y2="411.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="935.0" cy="411.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="464" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#6B6880">SEA &amp; INLAND WATERWAY TRANSPORT ONLY</text>
+						<text x="30" y="502.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">FAS</text>
+						<text x="90" y="502.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Free Alongside Ship</text>
+						<line x1="350.0" y1="497.0" x2="1000.0" y2="497.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="497.0" x2="558.0" y2="497.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="558.0" y1="497.0" x2="1000.0" y2="497.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="558.0" cy="497.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="544.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">FOB</text>
+						<text x="90" y="544.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Free on Board</text>
+						<line x1="350.0" y1="539.0" x2="1000.0" y2="539.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="539.0" x2="597.0" y2="539.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="597.0" y1="539.0" x2="1000.0" y2="539.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<circle cx="597.0" cy="539.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="586.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">CFR</text>
+						<text x="90" y="586.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Cost and Freight</text>
+						<line x1="350.0" y1="581.0" x2="1000.0" y2="581.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="581.0" x2="597.0" y2="581.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="597.0" y1="581.0" x2="1000.0" y2="581.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<line x1="597.0" y1="574.0" x2="805.0" y2="574.0" stroke="#B08D57" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/>
+						<circle cx="805.0" cy="574.0" r="3" fill="#B08D57"/>
+						<circle cx="597.0" cy="581.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<text x="30" y="628.0" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" font-weight="500" fill="#0B0146">CIF</text>
+						<text x="90" y="628.0" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="13.5" fill="#14121F">Cost, Insurance and Freight</text>
+						<line x1="350.0" y1="623.0" x2="1000.0" y2="623.0" stroke="#D9D4C8" stroke-width="6" stroke-linecap="round"/>
+						<line x1="350.0" y1="623.0" x2="597.0" y2="623.0" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<line x1="597.0" y1="623.0" x2="1000.0" y2="623.0" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<line x1="597.0" y1="616.0" x2="805.0" y2="616.0" stroke="#B08D57" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/>
+						<circle cx="805.0" cy="616.0" r="3" fill="#B08D57"/>
+						<circle cx="597.0" cy="623.0" r="5.5" fill="#F5F3EE" stroke="#800020" stroke-width="2.5"/>
+						<line x1="350.0" y1="658" x2="1000.0" y2="658" stroke="#D9D4C8" stroke-width="1"/>
+						<line x1="350.0" y1="654" x2="350.0" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="350.0" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">Seller's</text>
+						<text x="350.0" y="685" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">premises</text>
+						<line x1="480.0" y1="654" x2="480.0" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="480.0" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">Handed to</text>
+						<text x="480.0" y="685" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">carrier</text>
+						<line x1="597.0" y1="654" x2="597.0" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="597.0" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">On board /</text>
+						<text x="597.0" y="685" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">main carriage</text>
+						<line x1="805.0" y1="654" x2="805.0" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="805.0" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">Destination</text>
+						<text x="805.0" y="685" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">port</text>
+						<line x1="902.5" y1="654" x2="902.5" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="902.5" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">Named place</text>
+						<text x="902.5" y="685" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">of destination</text>
+						<line x1="1000.0" y1="654" x2="1000.0" y2="662" stroke="#6B6880" stroke-width="1"/>
+						<text x="1000.0" y="674" text-anchor="middle" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="8.5" fill="#6B6880">Unloaded</text>
+						<line x1="30" y1="698" x2="1000" y2="698" stroke="#D9D4C8" stroke-width="1"/>
+						<line x1="30" y1="722" x2="56" y2="722" stroke="#0B0146" stroke-width="6" stroke-linecap="round"/>
+						<text x="64" y="726" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="12.5" fill="#14121F">Seller bears the risk</text>
+						<line x1="230.29999999999998" y1="722" x2="256.29999999999995" y2="722" stroke="#800020" stroke-width="6" stroke-linecap="round"/>
+						<text x="264.29999999999995" y="726" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="12.5" fill="#14121F">Buyer bears the risk</text>
+						<line x1="424.29999999999995" y1="722" x2="450.29999999999995" y2="722" stroke="#B08D57" stroke-width="3" stroke-dasharray="1 4" stroke-linecap="round"/>
+						<text x="458.29999999999995" y="726" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="12.5" fill="#14121F">Seller pays freight / insurance beyond risk transfer (C-terms)</text>
+						<text x="30" y="756" font-family="'Source Sans 3', 'Source Sans Pro', sans-serif" font-size="11" fill="#6B6880">Simplified for orientation purposes &#8212; always confirm exact obligations against the official ICC Incoterms&#174; 2020 rulebook.</text>
+					</svg>
+				</div>
+			</div>
+
+			<div>
+				Disclaimer
+			</div>
+		</section>
+	</main>
+{% endblock %}

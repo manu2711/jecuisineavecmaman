@@ -1,0 +1,40 @@
+.news {
+  padding: 40px 0 100px 0;
+
+  h1 {
+  padding: 14px 0;
+  }
+
+  a {
+    color: var(--burgundy);
+  }
+}
+
+.news-show-grid{
+  display: grid;
+  grid-template-columns: 800px 1fr;
+  gap: 20px;
+}
+
+.news-date {
+  color: var(--burgundy);
+  font-weight: bold;
+}
+
+.news-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.news-source {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.disclaimer {
+  margin-top: 4rem;
+  font-size: 0.8rem;
+  text-align: justify;
+  color: var(--ink-soft);
+}

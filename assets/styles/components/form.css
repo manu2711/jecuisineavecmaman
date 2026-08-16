@@ -1,0 +1,48 @@
+form {
+    width: 100%;
+}
+
+label.required:after {
+    content: " *";
+    color: red;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.form-label {
+    margin-bottom: 0.5rem;
+}
+
+.form-row ul {
+    color: red;
+}
+
+.form-control {
+    appearance: none;
+    padding: 0.375rem 0.75rem;
+    display: block;
+    width: 100%;
+    line-height: 1.2;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    outline: white;
+    color: black;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    outline: 2px solid #57B6E4;
+}
+
+input:focus {
+    outline: 2px solid #57B6E4;
+}
+
+textarea {
+    font: inherit;
+    text-transform: none;
+}

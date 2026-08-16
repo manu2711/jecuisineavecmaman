@@ -1,0 +1,54 @@
+{% extends 'admin/admin_base.html.twig' %}
+
+{% block title %}Admin | News
+{% endblock %}
+
+{% block body %}
+	<div class="admin-shell">
+
+		{% include "./admin/_admin_sidebar.html.twig" %}
+
+		<!-- MAIN -->
+		<div class="admin-main">
+
+			{% include "./admin/_admin_header.html.twig" %}
+
+			<main class="admin-content">
+				
+
+					<!-- CONFIGURATIONS TABLE -->
+					<section class="panel panel-table">
+						<div class="panel-head">
+							<h2>News</h2>
+							<a href="#" class="link-more">Voir tout →</a>
+						</div>
+
+						<table class="data-table">
+							<thead>
+								<tr>
+									<th>Title</th>
+									<th>Date</th>
+									<th>Action</th>
+								</tr>
+							</thead>
+							<tbody>
+								{% for article in articles %}
+									<tr>
+										<td>{{ article.title }}</td>
+										<td>{{ article.createdAt | date('d.m.y') }}</td>
+										<td>
+											<a href="{{ path('admin_article_edit', {id: article.id, slug: article.slug}) }}">Edit</a>
+											Delete
+										</td>
+									</tr>
+								{% endfor %}
+							</tbody>
+						</table>
+					</section>					
+
+					</div>
+				
+			</main>
+		</div>
+	</div>
+{% endblock %}

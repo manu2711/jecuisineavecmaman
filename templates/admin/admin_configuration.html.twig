@@ -1,4 +1,4 @@
-{% extends 'base.html.twig' %}
+{% extends 'admin/admin_base.html.twig' %}
 
 {% block title %}Admin | Configuration
 {% endblock %}
@@ -47,6 +47,7 @@
 								<tr>
 									<th>Name</th>
 									<th>Content</th>
+									<th>Action</th>
 								</tr>
 							</thead>
 							<tbody>
@@ -54,6 +55,7 @@
 									<tr>
 										<td class="mono">{{ configuration.name }}</td>
 										<td>{{ configuration.content }}</td>
+										<td>Edit</td>
 									</tr>
 								{% endfor %}
 							</tbody>

@@ -1,0 +1,32 @@
+:root{
+  --navy: #0B0146;
+  --navy-soft: #1A1054;
+  --burgundy: #800020;
+  --burgundy-soft: #9A1F3D;
+  --gold: #B08D57;
+  /* --paper: #F5F3EE; */
+  --paper: #FAF9F6;
+  --paper-dim: #EAE6DC;
+  --ink: #14121F;
+  --ink-soft: #4B4860;
+  --ink-faint: #9C99AC;
+  --line: #D9D4C8;
+  /* --line: #E4E1D8; */
+  --white: #FFFFFF;
+
+  --success: #2F6D4F;
+  --success-bg: #E8F0EB;
+  --warning-bg: #F3ECDF;
+  --danger-bg: #F5E6E9;
+  --info-bg: #E9E7F2;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  /* --font-body: 'Source Sans Pro', sans-serif; */
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --shadow-card: 0 20px 50px -20px rgba(11,1,70,0.25);
+}
+

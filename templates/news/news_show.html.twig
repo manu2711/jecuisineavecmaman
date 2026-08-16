@@ -1,0 +1,36 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ForwardHub
+{% endblock %}
+
+{% block body %}
+	<main>
+		<!-- NEWS -->
+		<section class="news">
+			<div class="wrap">
+				<div class="news-show-grid">
+					<article>
+						<span class="news-date">{{ article.createdAt | date('j F Y') }}</span>
+						<h1>{{ article.title }}</h1>
+						<figure>
+							<img src="{{ vich_uploader_asset(article) | imagine_filter('cover') }}" class="news-card-img" alt="{{ article.title }}">
+							<figcaption>{{ article.caption }}</figcaption>
+						</figure>
+						<p>{{ article.content | raw }}</p>
+						<p class="news-source">source: {{ article.source }} | <a href="#">Read the original article here</a></p>
+
+
+						<div class="disclaimer">
+							The news and articles featured on ForwardHub are curated from publicly available third-party sources. ForwardHub is not the original author of this content and does not claim ownership over it. Where possible, original sources are credited and linked. <br>
+							While we make reasonable efforts to select accurate and relevant content, ForwardHub does not guarantee the accuracy, completeness, or timeliness of the information presented and is not responsible for any errors, omissions, or outdated information contained within third-party content. Views and opinions expressed in curated articles belong solely to their original authors and do not necessarily reflect the views of ForwardHub. <br>
+							This content is provided for informational purposes only and should not be considered professional, legal, or logistics advice. For the most accurate and up-to-date information, please refer to the original source.
+						</div>
+					</article>
+					<div>Advertising</div>
+				</div>
+
+			</div>
+		</section>
+
+	</main>
+{% endblock %}

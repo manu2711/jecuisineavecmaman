@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}ForwardHub{% endblock %}</title>
+        <link rel="icon" href="{{ '/assets/images/favicon.ico' }}">
+        <script src="https://cdn.tiny.cloud/1/sxwd4fl8rhb10sql3zvsigrsz44ndx64aprgj6uulvudkjic/tinymce/6/tinymce.min.js" referrerpolicy="origin"></script>
+        {% block stylesheets %}
+        {% endblock %}
+
+        {% block javascripts %}
+            {% block importmap %}{{ importmap('app') }}{% endblock %}
+        {% endblock %}
+
+    </head>
+    <body>
+        {% block body %}{% endblock %}
+    </body>
+</html>
