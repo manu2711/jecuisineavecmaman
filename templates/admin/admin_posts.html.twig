@@ -1,0 +1,68 @@
+{% extends 'admin/admin_base.html.twig' %}
+
+{% block title %}Admin | Post
+{% endblock %}
+
+{% block body %}
+	<div class="admin-shell">
+
+		{% include "./admin/_admin_sidebar.html.twig" %}
+
+		<!-- MAIN -->
+		<div class="admin-main">
+
+			<header class="topbar">
+				<div class="topbar-search">
+					<svg viewbox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+					<input type="text" placeholder="Search Post">
+				</div>
+				<div class="topbar-actions">
+					<button class="icon-btn" aria-label="Notifications">
+						<svg viewbox="0 0 24 24"><path d="M12 3a5 5 0 0 0-5 5v3.5c0 .8-.3 1.6-.8 2.3L5 16h14l-1.2-2.2c-.5-.7-.8-1.5-.8-2.3V8a5 5 0 0 0-5-5Z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+						<span class="notif-dot"></span>
+					</button>
+					<a href="{{ path('admin_post_new' )}}" class="btn btn-primary">New Post</a>
+				</div>
+			</header>
+
+			<main
+				class="admin-content">
+
+
+				<!-- CONFIGURATIONS TABLE -->
+				<section class="panel panel-table">
+					<div class="panel-head">
+						<h2>Posts</h2>
+						<a href="#" class="link-more">Voir tout →</a>
+					</div>
+
+					<table class="data-table">
+						<thead>
+							<tr>
+								<th>Cover</th>
+								<th>Title</th>
+								<th>Published On</th>
+								<th>Action</th>
+							</tr>
+						</thead>
+						<tbody>
+							{% for post in posts %}
+								<tr>
+									<td><img src="{{ vich_uploader_asset(post) | imagine_filter('mini') }}" class="cover-mini" alt="{{ post.title }}"></td>
+									<td>{{ post.title }}</td>
+									<td>{{ post.createdAt | date('d.m.y') }}</td>
+									<td>
+										<a href="{{ path('admin_post_edit', {id: post.id, slug: post.slug}) }}">Edit</a>
+										Delete
+									</td>
+								</tr>
+							{% endfor %}
+						</tbody>
+					</table>
+				</section>
+
+			</div>
+
+		</main>
+	</div>
+</div>{% endblock %}

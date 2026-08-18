@@ -1,0 +1,49 @@
+{% extends 'admin/admin_base.html.twig' %}
+
+{% block title %}Admin | Configuration
+{% endblock %}
+
+{% block body %}
+	<div class="admin-shell">
+
+		{% include "./admin/_admin_sidebar.html.twig" %}
+
+		<!-- MAIN -->
+		<div class="admin-main">
+
+			{% include "./admin/_admin_header.html.twig" %}
+
+			<main class="content">
+				<div class="content-head">
+					<div>
+						<h1>Posts</h1>
+					</div>
+				</div>
+
+				<!-- NEWS POST TABLE -->
+				<section class="panel panel-table">
+					<div class="panel-head">
+
+						{{ form_start(postForm)}}
+
+						<div class="form-row">
+							{{ form_label(postForm.title) }}
+							{{ form_widget(postForm.title) }}
+						</div>
+						<div class="form-row">
+							{{ form_label(postForm.imageFile) }}
+							{{ form_widget(postForm.imageFile) }}
+						</div>
+						<div class="form-row">
+							{{ form_label(postForm.content) }}
+							{{ form_widget(postForm.content) }}
+						</div>
+
+						{{ form_end(postForm)}}
+					</div>
+				</section>
+
+			</main>
+		</div>
+	</div>
+{% endblock %}

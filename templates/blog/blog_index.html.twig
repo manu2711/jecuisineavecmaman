@@ -1,0 +1,46 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ForwardHub
+{% endblock %}
+
+{% block body %}
+	<main>
+		<!-- NEWS -->
+		<section class="news">
+			<div class="wrap">
+
+				<section class="news-wrap">
+					<div class="wrap">
+						<div class="title-wrap">
+							<h2 class="title">Blog</h2>
+							<span class="read-more">
+								<a href="{{ path('news') }}">more →</a>
+							</span>
+						</div>
+						<div
+							class="news-grid">
+							{% for post in posts | slice(0, 4) %}
+								<article class="news-card">
+									{% if post.imageName %}
+										<img src="{{ vich_uploader_asset(post) | imagine_filter('thumb') }}" class="news-card-img" alt="{{ post.title }}">
+									{% else %}
+										<img src="https://picsum.photos/250/200" class="news-card-img" alt="{{ post.title }}">
+									{% endif %}
+
+									<div class="news-card-body">
+										<p>{{ post.createdAt | date('j F Y' )}}</p>
+										<h3 class="news-card-title">
+											<a href="{{ path('blog_show', {id:post.id, slug:post.slug})}}">{{ post.title }}</a>
+										</h3>
+									</div>
+								</article>
+							{% endfor %}
+						</div>
+					</div>
+				</section>
+
+			</div>
+		</section>
+
+	</main>
+{% endblock %}

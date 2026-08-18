@@ -26,6 +26,7 @@
 						<table class="data-table">
 							<thead>
 								<tr>
+									<th>Cover</th>
 									<th>Title</th>
 									<th>Date</th>
 									<th>Action</th>
@@ -34,6 +35,7 @@
 							<tbody>
 								{% for article in articles %}
 									<tr>
+										<td><img src="{{ vich_uploader_asset(article) | imagine_filter('mini') }}" class="cover-mini" alt="{{ article.title }}"></td>
 										<td>{{ article.title }}</td>
 										<td>{{ article.createdAt | date('d.m.y') }}</td>
 										<td>
