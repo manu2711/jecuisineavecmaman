@@ -2,7 +2,6 @@
 
 namespace App\Controller;
 
-use App\Repository\ArticleRepository;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
@@ -10,12 +9,10 @@ use Symfony\Component\Routing\Attribute\Route;
 final class HomeController extends AbstractController
 {
     #[Route('/', name: 'home')]
-    public function index(ArticleRepository $articleRepository): Response
+    public function index(): Response
     {
-        $articles = $articleRepository->findBy([], ['createdAt' => 'DESC']);
-
         return $this->render('home/index.html.twig', [
-            'articles' => $articles,
+            'coeur' => "Jan-Niky",
         ]);
     }
 }

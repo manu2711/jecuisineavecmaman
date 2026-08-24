@@ -2,16 +2,16 @@
 
 namespace App\Entity;
 
-use App\Repository\PostRepository;
+use App\Repository\RecipeRepository;
 use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\HttpFoundation\File\File;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-#[ORM\Entity(repositoryClass: PostRepository::class)]
-#[ORM\EntityListeners(['App\EntityListener\PostListener'])]
+#[ORM\Entity(repositoryClass: RecipeRepository::class)]
 #[Vich\Uploadable]
-class Post
+#[ORM\EntityListeners(['App\EntityListener\RecipeListener'])]
+class Recipe
 {
     #[ORM\Id]
     #[ORM\GeneratedValue]
@@ -24,19 +24,16 @@ class Post
     #[ORM\Column(length: 255)]
     private ?string $slug = null;
 
+    #[ORM\Column(type: Types::TEXT)]
+    private ?string $step = null;
+
     #[ORM\Column]
     private ?\DateTimeImmutable $createdAt = null;
 
-    #[ORM\Column(nullable: true)]
+    #[ORM\Column]
     private ?\DateTimeImmutable $updatedAt = null;
 
-    #[ORM\Column(nullable: true)]
-    private ?\DateTimeImmutable $publishedAt = null;
-
-    #[ORM\Column(type: Types::TEXT)]
-    private ?string $content = null;
-
-    #[Vich\UploadableField(mapping: 'posts', fileNameProperty: 'imageName')]
+    #[Vich\UploadableField(mapping: 'recipes', fileNameProperty: 'imageName')]
     private ?File $imageFile = null;
 
     #[ORM\Column(nullable: true)]
@@ -76,6 +73,18 @@ class Post
         return $this;
     }
 
+    public function getStep(): ?string
+    {
+        return $this->step;
+    }
+
+    public function setStep(string $step): static
+    {
+        $this->step = $step;
+
+        return $this;
+    }
+
     public function getCreatedAt(): ?\DateTimeImmutable
     {
         return $this->createdAt;
@@ -96,30 +105,6 @@ class Post
     public function setUpdatedAt(\DateTimeImmutable $updatedAt): static
     {
         $this->updatedAt = $updatedAt;
-
-        return $this;
-    }
-    
-    public function getPublishedAt(): ?\DateTimeImmutable
-    {
-        return $this->publishedAt;
-    }
-
-    public function setPublishedAt(?\DateTimeImmutable $publishedAt): static
-    {
-        $this->publishedAt = $publishedAt;
-
-        return $this;
-    }
-
-    public function getContent(): ?string
-    {
-        return $this->content;
-    }
-
-    public function setContent(string $content): static
-    {
-        $this->content = $content;
 
         return $this;
     }

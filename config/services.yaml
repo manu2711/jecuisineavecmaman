@@ -23,9 +23,5 @@ services:
     # please note that last definitions always *replace* previous ones
 
     # ENTITY LISTENERS
-    App\EntityListener\ConfigurationListener:
-        tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to Configuration Entity
-    App\EntityListener\ArticleListener:
-        tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to Article Entity
-    App\EntityListener\PostListener:
-        tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to Post Entity
+    App\EntityListener\RecipeListener:
+        tags: [{name: 'doctrine.orm.entity_listener'}] #Do not forget to add ORM\EntityListener to Recipe Entity

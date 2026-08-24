@@ -61,3 +61,13 @@
 
 .news-card-body h3{ font-size: 1.08rem; font-weight: 500; margin-bottom: 10px; }
 .news-card-body p{ font-size: 0.9rem; color: var(--ink-soft); margin: 0; }
+
+/* ===== Navy Strip ===== */
+.navy-strip{
+  background: var(--navy);
+  color: var(--white);
+  padding: 40px 0;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.6rem;
+}

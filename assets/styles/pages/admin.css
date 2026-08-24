@@ -262,7 +262,7 @@ img, svg{ display: block; }
 .stat-value{
   font-family: var(--font-display);
   font-size: 1.7rem;
-  color: var(--navy);
+  /* color: var(--navy); */
   font-weight: 500;
 }
 .stat-delta{ font-size: 0.78rem; font-weight: 500; }
