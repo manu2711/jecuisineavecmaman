@@ -1,8 +1,63 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}ForwardHub
+{% block title %}Je cuisine comme maman
 {% endblock %}
 
 {% block body %}
-	
+
+	<section class="hero">
+		<div class="hero-inner">
+			<span class="tag">Nouveau chaque semaine</span>
+			<h1>Le monde dans votre assiette, comme maman le faisait</h1>
+			<p>Des recettes pleines de peps, testées et approuvées en famille.</p>
+			<a href="#recettes" class="btn">Je découvre</a>
+		</div>
+	</section>
+
+	<main class="section" id="recettes">
+		<h2>Dernières recettes</h2>
+        <h3>{{ coeur }}</h3>
+
+		<div class="recipe-grid">
+
+			<article class="card">
+				<div class="card-photo" aria-hidden="true">Photo</div>
+				<div class="card-body">
+					<span class="country">Maroc</span>
+					<h3>Tajine du dimanche</h3>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-photo" aria-hidden="true">Photo</div>
+				<div class="card-body">
+					<span class="country">Italie</span>
+					<h3>Lasagnes de maman</h3>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-photo" aria-hidden="true">Photo</div>
+				<div class="card-body">
+					<span class="country">Vietnam</span>
+					<h3>Bo bun maison</h3>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-photo" aria-hidden="true">Photo</div>
+				<div class="card-body">
+					<span class="country">France</span>
+					<h3>Gratin dauphinois</h3>
+				</div>
+			</article>
+
+		</div>
+
+		<div class="adslot">
+			<p>Emplacement publicitaire</p>
+			<small>728 x 90 / responsive</small>
+		</div>
+	</main>
+
 {% endblock %}

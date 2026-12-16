@@ -2,7 +2,7 @@
 
 namespace App\Form;
 
-use App\Entity\Article;
+use App\Entity\Recipe;
 use Symfony\Component\Form\AbstractType;
 use Symfony\Component\Form\Extension\Core\Type\SubmitType;
 use Symfony\Component\Form\Extension\Core\Type\TextareaType;
@@ -11,7 +11,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 use Vich\UploaderBundle\Form\Type\VichImageType;
 
-class ArticleType extends AbstractType
+class RecipeType extends AbstractType
 {
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
@@ -20,20 +20,12 @@ class ArticleType extends AbstractType
                 'attr' => ['class' => 'form-control'],
                 'label_attr' => ['class' => 'form-label']
             ])
-            ->add('source', TextType::class, [
-                'attr' => ['class' => 'form-control'],
-                'label_attr' => ['class' => 'form-label']
-            ])
             ->add('imageFile', VichImageType::class, [
                 'attr' => ['class' => 'form-control'],
                 'label_attr' => ['class' => 'form-label'],
                 'required' => false
             ])
-            ->add('caption', TextType::class, [
-                'attr' => ['class' => 'form-control'],
-                'label_attr' => ['class' => 'form-label']
-            ])
-            ->add('content', TextareaType::class, [
+            ->add('step', TextareaType::class, [
                 'required' => false,
                 'attr' => ['class' => 'text-editor'],
                 'label_attr' => ['class' => 'form-label']
@@ -47,7 +39,7 @@ class ArticleType extends AbstractType
     public function configureOptions(OptionsResolver $resolver): void
     {
         $resolver->setDefaults([
-            'data_class' => Article::class,
+            'data_class' => Recipe::class,
         ]);
     }
 }
